@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 05</title>
+</head>
+<body>
+    
+    <script>
+        // Solicitar al usuario la cantidad de alumno
+        // Solicitar al usuario la cantidad de notas por alumnos
+
+        // Solicitar cada uno de los alumnos con las notas correspondientes
+        // Calcular el promedio de los alumnos
+        // Informar cual es el alumno con mejor promedio
+
+
+        const notaAprobacion = 6;
+        const alumnos = [];
+
+        let cantidadAlumnos;
+
+        while (isNaN(cantidadAlumnos) || cantidadAlumnos < 1) {
+            cantidadAlumnos = Number(prompt('Ingrese la cantidad de alumnos'));
+        }
+
+        let cantidadNotas;
+
+        while (isNaN(cantidadNotas) || cantidadNotas < 1) {
+            cantidadNotas = Number(prompt('Ingrese la cantidad de notas'));
+        }
+
+        for (let i = 1; i <= cantidadAlumnos; i++) {
+            const alumno = {};
+
+            while (!alumno.nombre) {
+                alumno.nombre = prompt(`Ingrese el nombre del alumno ${i}`);
+            }
+
+            while (!alumno.apellido) {
+                alumno.apellido = prompt(`Ingrese el apellido del alumno ${i}`);
+            }
+
+            alumno.notas = [];
+
+            let sumaNotas = 0;
+            for (let j = 0; j < cantidadNotas; j++) {
+                let nota = 0;
+
+                while (isNaN(nota) || nota < 1 || nota > 10) {
+                    nota = Number(prompt(`Ingrese la nota ${j + 1} del alumno ${i}`))
+                }
+
+                alumno.notas.push(nota);
+                sumaNotas += nota; // sumaNotas = sumaNotas + nota;
+            }
+
+            alumno.promedio = sumaNotas / cantidadNotas;
+
+            console.log(alumno);
+
+            alumnos.push(alumno);
+        }
+
+        // let mejorPromedio = alumnos[0].promedio;
+        // let alumnoMejorPromedio = alumnos[0];
+
+        // for (let i = 1; i < cantidadAlumnos; i++) {
+        //     if (alumnos[i].promedio > mejorPromedio) {
+        //         mejorPromedio = alumnos[i].promedio;
+        //         alumnoMejorPromedio = alumnos[i];
+        //     }
+        // }
+
+        let mejorPromedio = 0;
+        let alumnoMejorPromedio = null;
+
+        for (let i = 0; i < cantidadAlumnos; i++) {
+            if (alumnos[i].promedio > mejorPromedio) {
+                mejorPromedio = alumnos[i].promedio;
+                alumnoMejorPromedio = alumnos[i];
+            }
+        }
+
+        alert(`El alumno con el mejor promedio es ${alumnoMejorPromedio.nombre} ${alumnoMejorPromedio.apellido} (${alumnoMejorPromedio.promedio})`);
+
+
+        console.log(alumnos);
+
+        // const alumno2 = {};
+
+        // alumno2.nombre = prompt('Ingrese el nombre del alumno 2');
+        // alumno2.apellido = prompt('Ingrese el apellido del alumno 2');
+        // alumno2.notas = [];
+
+        // alumno2.notas.push(Number(prompt('Ingrese la nota 1 del alumno 2')));
+        // alumno2.notas.push(Number(prompt('Ingrese la nota 2 del alumno 2')));
+        // alumno2.notas.push(Number(prompt('Ingrese la nota 3 del alumno 2')));
+
+        // alumno2.promedio = (alumno2.notas[0] + alumno2.notas[1] + alumno2.notas[2]) / 3;
+
+        // console.log(alumno2);
+
+        // if (alumno1.promedio > alumno2.promedio) { 
+        //     alert(`${alumno1.nombre} ${alumno1.apellido} tiene el mejor promedio ${alumno1.promedio}`);
+        // } else if (alumno2.promedio > alumno1.promedio) {
+        //     alert(`${alumno2.nombre} ${alumno2.apellido} tiene el mejor promedio ${alumno2.promedio}`);
+        // } else {
+        //     alert(`Ambos alumnos tiene el mismo promedio ${alumno1.promedio}`);
+        // }
+
+        // if (alumno1.promedio >= notaAprobacion && alumno2.promedio >= notaAprobacion) {
+        //     alert('Los 2 alumnos aprobaron la materia');
+        // } else if (alumno1.promedio >= notaAprobacion) {
+        //     alert('El alumno 1 aprobo la materia');
+        // } else if (alumno2.promedio >= notaAprobacion) {
+        //     alert('El alumno 2 aprobo la materia');
+        // } else {
+        //     alert('Ambos alumnos desaprobaron la materia');
+        // }
+
+
+
+        // //NOTAS ALUMNOS UNO
+        
+		// var notaUno = Number(prompt("Ingrese la nota uno del alumno uno"));
+		// var notaDos = Number(prompt("Ingrese la nota dos del alumno uno"));
+		// var notaTres = Number(prompt("Ingrese la nota tres del alumno uno"));
+		
+        // //NOTAS ALUMNOS DOS
+		// var notaA = Number(prompt("Ingrese la nota uno del alumno dos"));
+		// var notaB = Number(prompt("Ingrese la nota dos del alumno dos"));
+		// var notaC = Number(prompt("Ingrese la nota tres del alumno dos"));
+		// const promedio = 3;
+		// //const notas = "";
+		// const datosAlumnos = [
+		// 		alumnoUno = {
+		// 			nombre : "Alberto",
+		// 			apellido : "Caceres",
+		// 			notas : [notaUno, notaDos, notaTres]
+		// 		},				
+		// 		alumnoDos = {
+		// 			nombre : "Juan",
+		// 			apellido : "Martinez",
+		// 			notas : [notaA, notaB, notaC]
+		// 		}
+		// ];
+		
+		// let suma = 0;
+		// let promedioAlumnoUno = 0;
+		// for(let i = 0; i < alumnoUno.notas.length; i++){
+		// 	suma += alumnoUno.notas[i];
+		// 	promedioAlumnoUno = suma / alumnoUno.notas.length;
+		// }
+		// //alert(promedioAlumnoUno);
+		
+		// let sumar = 0;
+		// let promedioAlumnoDos = 0;
+		// for(let i = 0; i < alumnoDos.notas.length; i++){
+		// 	sumar += alumnoDos.notas[i];
+		// 	promedioAlumnoDos = sumar / alumnoDos.notas.length;
+		// }
+		// //alert(promedioAlumnoDos);	
+	
+		// alert("El alumno " + alumnoUno.nombre + " "+ alumnoUno.apellido +" tiene nota " + promedioAlumnoUno);
+		// alert("El alumno " + alumnoDos.nombre + " "+ alumnoDos.apellido +" tiene nota " + promedioAlumnoDos);
+		// if(promedioAlumnoUno > promedioAlumnoDos){
+		// 	alert("El mejor promedio es el alumno uno");
+		// }else if(promedioAlumnoUno < promedioAlumnoDos){
+		// 	alert("El mejor promedio es el alumno dos");
+		// }
+    </script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 01</title>
+</head>
+<body>
+    
+    <script>
+        'use strict';
+
+        // Comentario de linea
+        /*
+            Comentario
+            de
+            bloque
+        */
+
+        let nombre;
+        nombre = 'jonathan';
+        // console.log('hola');
+        console.log(nombre);
+
+        let apellido = 'm';
+        console.log(apellido);
+
+        // let variable = 'hola';
+        // variable = 1;
+        // variable = true;
+        // console.log(variable);
+
+        let edad = 1;
+        console.log(edad);
+
+        let pi = 3.14;
+        console.log(pi);    
+        
+        let verdadero = true;
+        let falso = false;
+
+        let indefinido = undefined;
+        let nulo = null;
+
+        let variable;
+        console.log(variable); // undefined
+
+        console.log(typeof nombre); // string
+        console.log(typeof pi); // number
+        console.log(typeof verdadero); // boolean
+        console.log(typeof indefinido); // undefined
+        console.log(typeof nulo); // object (null)
+
+        // let cliente = null;
+
+        let nombreDelUsario = 'usuario';
+
+        const iva = 21;
+        // iva = 10.5;
+
+        // const constante = 'valor';
+
+        const direccion = 'Av. Cordoba 800';
+
+
+        const suma = 10 + 20;
+        console.log(suma);
+
+        const resta = 10 - 20;
+        console.log(resta);
+
+        const multiplicar = 10 * 20;
+        console.log(multiplicar);
+
+        const dividir = 10 / 20;
+        console.log(dividir);
+
+        const resto = 21 % 10;
+        console.log(resto);
+
+        const calculo = 10 + 20 * 3;
+        console.log(calculo);
+
+        // const promedio = (10 + 8 + 7) / 3;
+        // console.log(promedio);
+
+
+        console.log('El numero 10 es mayor que el numero 20', 10 > 20); // false
+        console.log('El numero 20 es mayor que el numero 10', 20 > 10); // true
+
+        console.log('El numero 10 es menor que el numero 20', 10 < 20); // true
+        console.log('El numero 20 es menor que el numero 10', 20 < 10); // false
+
+        console.log('El numero 10 es menor que el numero 10', 10 < 10); // false
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10); // true
+
+        console.log('El numero 10 es mayor que el numero 10', 10 > 10); // false
+        console.log('El numero 10 es mayor o igual que el numero 10', 10 >= 10); // true
+
+        console.log('El numero 10 es igual que el numero 10', 10 == 10); // true
+        console.log('El numero 10 es distinto que el numero 20', 10 != 20); // true
+
+        // console.log('El numero 10 es igual que el string "10"', 10 == '10'); // true
+        // console.log('El numero 10 es distinto que el string "10"', 10 != '10'); // false
+
+        console.log('El numero 10 es igual (e) que el string "10"', 10 === '10'); // false
+        console.log('El numero 10 es distinto (e) que el string "10"', 10 !== '10'); // true
+
+
+
+        // alert('Los datos se guardaron exitosamente');
+
+        // const eliminar = confirm('Esta seguro que desea eliminar el producto?');
+        // alert(eliminar);
+
+        // prompt('Ingrese su nombre', 'Jonathan');
+        // const nombreDelUsuario = prompt('Ingrese su nombre');
+        // alert(nombreDelUsuario);
+        // console.log(nombreDelUsuario);
+        // console.log(typeof nombreDelUsuario);
+
+
+
+        // const edadDelUsuario = Number(prompt('Ingrese su edad'));
+
+
+        // const edadDelUsuarioString = prompt('Ingrese su edad');
+        // const edadDelUsuario = Number(edadDelUsuarioString);
+
+
+        // if (edadDelUsuario >= 18) {
+        //     alert('Sos mayor de edad');
+        // }
+
+        // if (edadDelUsuario < 18) {
+        //     alert('Sos menor de edad');
+        // }
+
+        // if (edadDelUsuario >= 18) {
+        //     alert('Sos mayor de edad');
+        // } else {
+        //     alert('Sos menor de edad');
+        // }
+
+        // if (edadDelUsuario < 18) {
+        //     alert('Sos menor de edad');
+        // } else {
+        //     alert('Sos mayor de edad');
+        // }
+
+
+        // Solicitar al usuario que ingrese 3 notas
+        // Calcular el promedio de las 3 notas
+        // Informar si el alumno aprobo o no la materia ( promedio >= 6 )
+
+
+        const notaUno = parseInt(prompt('Ingrese la nota 1'), 10);
+		const notaDos = parseInt(prompt('Ingrese la nota 2'), 10);
+		const notaTres = parseInt(prompt('Ingrese la nota 3'), 10);
+		const cantNotas = 3; // no magic numbers
+		const promedio = (notaUno + notaDos + notaTres) / cantNotas;
+		
+		if (promedio >= 6) {
+			alert('El alumno aprobo el examen');
+		} else {
+			alert('El alumno desaprobo el examen');
+		}	
+
+
+        // const(3+9+10) = 22;
+
+        // if(alumnoAprobo >= 6) ¨{
+
+        //     alert('Aprobe la materia');
+        // } else {}
+
+
+        // let notaDeMatematica = Number(prompt('Ingrese la nota de Matematica'));
+        // console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10); 
+        // let notaDeLengua = Number(prompt('Ingrese la nota de Lengua'));
+        // console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10); 
+        // let notaDeHistoria = Number(prompt('Ingrese la nota de Historia'));
+        // console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        // let promedioDeNotas = (notaDeMatematica + notaDeLengua + notaDeHistoria) / 3;
+        // console.log(promedioDeNotas);
+        // if (promedioDeNotas >= 6) {
+        //     alert('Aprobo');
+        // } else {
+        //     alert('No aprobo');
+        // }
+    </script>
+</body>
+</html>

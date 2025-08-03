@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 06 - Eje 02</title>
+    <style>
+        #ctn-alumnos {
+            border: 1px solid black;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        #ctn-mejor-promedio {
+            border: 1px solid black;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .verde {
+            background-color: green;
+        }
+
+        .rojo {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="ctn-alumnos"></div>
+    <div id="ctn-mejor-promedio"></div>
+
+    <!-- <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Nota 1</th>
+                <th>Nota 2</th>
+                <th>Nota 3</th>
+                <th>Promedio</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Juan</td>
+                <td>Perez</td>
+                <td>10</td>
+                <td>9</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>Carlos</td>
+                <td>Gomez</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>2</td>
+            </tr>
+        </tbody>
+    </table> -->
+
+    <script>
+        const notaAprobacion = 6;
+        const alumnos = [];
+
+        let cantidadAlumnos;
+
+        while (isNaN(cantidadAlumnos) || cantidadAlumnos < 1) {
+            cantidadAlumnos = Number(prompt('Ingrese la cantidad de alumnos'));
+        }
+
+        let cantidadNotas;
+
+        while (isNaN(cantidadNotas) || cantidadNotas < 1) {
+            cantidadNotas = Number(prompt('Ingrese la cantidad de notas'));
+        }
+
+        for (let i = 1; i <= cantidadAlumnos; i++) {
+            const alumno = {};
+
+            while (!alumno.nombre) {
+                alumno.nombre = prompt(`Ingrese el nombre del alumno ${i}`);
+            }
+
+            while (!alumno.apellido) {
+                alumno.apellido = prompt(`Ingrese el apellido del alumno ${i}`);
+            }
+
+            alumno.notas = [];
+
+            let sumaNotas = 0;
+            for (let j = 0; j < cantidadNotas; j++) {
+                let nota = 0;
+
+                while (isNaN(nota) || nota < 1 || nota > 10) {
+                    nota = Number(prompt(`Ingrese la nota ${j + 1} del alumno ${i}`))
+                }
+
+                alumno.notas.push(nota);
+                sumaNotas += nota;
+            }
+
+            alumno.promedio = sumaNotas / cantidadNotas;
+
+            console.log(alumno);
+
+            alumnos.push(alumno);
+        }
+
+        let mejorPromedio = 0;
+        let alumnoMejorPromedio = null;
+
+        for (let i = 0; i < cantidadAlumnos; i++) {
+            if (alumnos[i].promedio > mejorPromedio) {
+                mejorPromedio = alumnos[i].promedio;
+                alumnoMejorPromedio = alumnos[i];
+            }
+        }
+
+
+        const ctnAlumnos = document.getElementById('ctn-alumnos');
+        const ctnMejorPromedio = document.getElementById('ctn-mejor-promedio');
+
+
+        let thNotas = '';
+        for (let i = 1; i <= cantidadNotas; i++) {
+            thNotas += `
+                <th>Nota ${i}</th>
+            `;
+        }
+
+
+        let tbody = '';
+        for (let i = 0; i < cantidadAlumnos; i++) {
+            const alumno = alumnos[i];
+            let notasHTML = '';
+            for (let j = 0; j < cantidadNotas; j++) {
+                notasHTML += `<td>${alumno.notas[j]}</td>`;
+            }
+
+            const clase = alumno.promedio >= notaAprobacion ? 'verde' : 'rojo'
+            tbody += `
+                <tr class="${clase}">
+                    <td>${alumno.nombre}</td>
+                    <td>${alumno.apellido}</td>
+                    ${notasHTML}
+                    <td>${alumno.promedio}</td>
+                </tr>
+            `;
+        }
+
+        ctnAlumnos.innerHTML = `
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        ${thNotas}
+                        <th>Promedio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    ${tbody}
+                </tbody>
+            </table>
+        `;
+
+        ctnMejorPromedio.innerHTML = `
+            El mejor promedio es <b>${alumnoMejorPromedio.nombre} ${alumnoMejorPromedio.apellido}</b> con un promedio de <strong>${alumnoMejorPromedio.promedio}</strong>
+        `
+    </script>
+</body>
+</html>

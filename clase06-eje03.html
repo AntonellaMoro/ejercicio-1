@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 06 - Eje 01</title>
+    <style>
+        .mayor-edad {
+            color: green;
+        }
+
+        .menor-edad {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="base"></div>
+    
+    <script>
+        const persona = {
+            nombre: prompt('Ingrese su nombre'),
+            apellido: prompt('Ingrese su apellido'),
+            edad: Number(prompt('Ingrese su edad')),
+            dni: Number(prompt('Ingrese su dni')),
+            direccion: prompt('Ingrese su direccion'),
+            telefono: Number(prompt('Ingrese su telefono'))
+        };
+
+        // const h1 = document.createElement('h1');
+        // // const texto = document.createTextNode('Bienvenido');
+        // // h1.appendChild(texto);
+        // h1.textContent = 'Bienvenido';
+        // document.body.appendChild(h1);
+
+        const clase = persona.edad >= 18 ? 'mayor-edad' : 'menor-edad';
+        
+        const contenedor = document.createElement('div');
+
+        const h2 = document.createElement('h2');
+        h2.textContent = `${persona.nombre} ${persona.apellido}`;
+        h2.classList.add(clase);
+
+        const ul = document.createElement('ul');
+        const liEdad = document.createElement('li');
+        liEdad.textContent = `Edad: ${persona.edad}`;
+
+        const liDNI = document.createElement('li');
+        liDNI.textContent = `DNI: ${persona.dni}`;
+
+        const liTelefono = document.createElement('li');
+        liTelefono.textContent = `Telefono: ${persona.telefono}`;
+
+        const liDireccion = document.createElement('li');
+        liDireccion.textContent = `Direccion: ${persona.direccion}`;
+
+        ul.append(liEdad, liDNI, liTelefono, liDireccion);
+
+        contenedor.append(h2, ul);
+
+        // document.body.appendChild(contenedor);
+
+        const base = document.getElementById('base');
+        base.appendChild(contenedor);
+
+
+
+        // contenedor.innerHTML = `
+        //     <h2>${persona.nombre} ${persona.apellido}</h2>
+        //     <ul>
+        //         <li>
+        //             <b>Edad:</b> ${persona.edad}
+        //         </li>
+        //         <li>
+        //             <b>DNI:</b> ${persona.dni}
+        //         </li>
+        //         <li>
+        //             <b>Telefono:</b> ${persona.telefono}
+        //         </li>
+        //         <li>
+        //             <b>Direccion:</b> ${persona.direccion}
+        //         </li>
+        //     </ul>
+        // `;
+
+        // const h2 = document.querySelector('h2');
+
+        // if (h2) {
+        //     const clase = persona.edad >= 18 ? 'mayor-edad' : 'menor-edad';
+        //     h2.classList.add(clase);
+        // }
+    </script>
+</body>
+</html>

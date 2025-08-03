@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 04 - Ciclos</title>
+</head>
+<body>
+    
+    <script>
+        // const nombre = prompt('Ingrese su nombre');
+        // const apellido = prompt('Ingrese su apellido');
+        // const dni = Number(prompt('Ingrese su dni'));
+        // const direccion = prompt('Ingrese su direccion');
+        // const telefono = Number(prompt('Ingrese su telefono'));
+
+
+        // const persona <--- nombre, apellido, dni, direccion, telefono
+
+
+        const objeto = {};
+        console.log(typeof objeto);
+        console.log(objeto);
+
+        objeto.nombre = 'valor'; // crea la propiedad "nombre"
+        objeto.nombre = 'nuevo valor'; // modificar el valor de la propiedad "nombre"
+        delete objeto.nombre; // elimina la propiedad "nombre"
+        console.log(objeto);
+
+        const persona = {
+            nombre: 'Carlos',
+            apellido: 'Gomez',
+            dni: 123213,
+            direccion: 'Av. Cordoba 800',
+            telefono: 123213123
+        };
+
+        console.log(persona);
+
+        persona.apellido = 'Perez';
+        
+        // alert(`Bienvenido ${persona.nombre} ${persona.apellido}`);
+        
+        // const persona2 = {
+        //     nombre: prompt('Ingrese su nombre'),
+        //     apellido: prompt('Ingrese su apellido'),
+        //     dni: Number(prompt('Ingrese su dni')),
+        //     direccion: prompt('Ingrese su direccion'),
+        //     telefono: Number(prompt('Ingrese su telefono')),
+        // }
+
+        // console.log(persona2);
+
+        // const persona3 = {};
+
+        // persona3.nombre = prompt('Ingrese su nombre');
+        // persona3.apellido = prompt('Ingrese su apellido');
+        // persona3.dni = Number(prompt('Ingrese su dni'));
+        // persona3.direccion = prompt('Ingrese su direccion');
+        // persona3.telefono = Number(prompt('Ingrese su telefono'));
+
+        // console.log(persona3);
+
+
+        const array = [];
+        console.log(array);
+        console.log('vacio?', array.length === 0);
+
+        // array[array.length] = 'Benjamin';
+        // array[array.length] = 'Antonella';
+        // array[array.length] = 'Carlos';
+        // array[array.length] = 'Carlos';
+        // array[array.length] = 'Federico';
+
+        array.push('Benjamin'); // Agrega al final
+        array.push('Antonella', 'Carlos', 'Carlos', 'Federico');
+
+        array.unshift('Guillermo', 'Juan', 'Matias', 'Pablo'); // Agrega al principio
+
+
+        array.unshift('Milagros');
+        array.push('Jonathan');
+
+
+        const primerEliminado = array.shift(); // elimina el primer elemento
+        console.log('Primer elemento eliminado: ', primerEliminado);
+
+        const ultimoEliminado = array.pop(); // elimina el ultimo elemento
+        console.log('Ultimo elemento eliminado: ', ultimoEliminado);
+
+        array[7] = 'Carlos 2'; // modifico el elemento que esta en la posicion 7
+
+        console.log(array);
+
+
+        const numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        console.log(numeros);
+        console.log('vacio?', numeros.length === 0);
+
+        const varios = [1, 'hola', true, null, undefined, {}, []];
+        console.log(varios);
+
+        const personaArray = ['carlos', 'perez', 1231312, 'Av. Cordoba', 6234234324];
+
+        // alert(`Bienvenido ${personaArray[0]} ${personaArray[1]}`);
+
+        const nombre = 0;
+        const apellido = 1;
+
+        // alert(`Bienvenido ${personaArray[nombre]} ${personaArray[apellido]}`);
+
+
+
+
+
+
+        // const nombreUsuario = prompt('Ingrese su nombre');
+
+        // if (nombreUsuario === null || nombreUsuario === '') {
+        //     alert('Error');
+        // } else {
+        //     alert('Bienvenido');
+        // }
+
+        // if (nombreUsuario) {
+        //     alert('Bienvenido');
+        // } else {
+        //     alert('Error');
+        // }
+
+        // if (!nombreUsuario) {
+        //     alert('Error');
+        // } else {
+        //     alert('Bienvenido');
+        // }
+
+
+
+        // const variable = [];
+
+        // if (variable) {
+        //     alert(true); // != 0, != '', {}, [], true
+        // } else {
+        //     alert(false); // == 0, NaN, '', undefined, null, false
+        // }
+
+
+
+
+        // let nombreUsuario = prompt('Ingrese su nombre');
+
+        // if (!nombreUsuario) {
+        //     nombreUsuario = prompt('Ingrese su nombre');
+
+        //     if (!nombreUsuario) {
+        //         nombreUsuario = prompt('Ingrese su nombre');
+
+        //         if (!nombreUsuario) {
+        //             nombreUsuario = prompt('Ingrese su nombre');
+
+        //             if (!nombreUsuario) {
+        //                 nombreUsuario = prompt('Ingrese su nombre');
+        //             }
+        //         }
+        //     }
+        // }
+
+        // while (!nombreUsuario) {
+        //     nombreUsuario = prompt('Ingrese su nombre');
+        // }
+
+        // alert('Bienvenido');
+
+
+        // let nombreUsuario = '';
+
+        // while (!nombreUsuario) {
+        //     nombreUsuario = prompt('Ingrese su nombre');
+        // }
+
+        // alert('Bienvenido');
+
+
+        // let nombreUsuario = 'Jonathan';
+
+        // do {
+        //     nombreUsuario = prompt('Ingrese su nombre');
+        // } while (!nombreUsuario);
+
+        // alert('Bienvenido');
+
+
+        // let n = 1;
+
+        // while (n < 11) {
+        //     console.log(n);
+        //     n++; // n = n + 1; // n += 1;
+        // }
+
+        // for (let n = 1; n < 11; n++) {
+        //     console.log(n);
+        // }
+
+
+        for (let i = 0; i < array.length; i++) {
+            console.log(array[i]);
+        }
+
+
+
+
+        // Solicitar al usuario la cantidad de alumno
+        // Solicitar al usuario la cantidad de notas por alumnos
+
+        // Solicitar cada uno de los alumnos con las notas correspondientes
+        // Calcular el promedio de los alumnos
+        // Informar cual es el alumno con mejor promedio
+        // Informar la cantidad de alumnos que aprobaron la materia
+
+
+
+        // cantidad de alumnos: 2
+        // cantidad de notas: 3
+
+        // [
+        //     {
+        //         nombre: 'Juan',
+        //         apellido: 'Perez',
+        //         notas: [8, 8, 8],
+        //         promedio: 8
+        //     },
+        //     {
+        //         nombre: 'Carlos',
+        //         apellido: 'Perez',
+        //         notas: [6, 6, 6],
+        //         promedio: 6
+        //     }
+        // ]
+
+        // (Juan Perez 8 8 8) <--- 8 <--- mejor promedio <--- 2 solo aprobo la materia
+        // (Carlos Perez 6 6 6) <--- 6
+
+
+
+    </script>
+</body>
+</html>

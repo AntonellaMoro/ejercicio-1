@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 06 - Eje 01</title>
+    <style>
+        #contenedor {
+            background-color: #999;
+        }
+
+        .mayor-edad {
+            color: green;
+        }
+
+        .menor-edad {
+            color: red;
+        }
+
+        .nombre {
+            font-size: 48px;
+        }
+    </style>
+</head>
+<body>
+    <div id="contenedor"></div>
+    
+    <script>
+        const contenedor = document.getElementById('contenedor');
+
+        const persona = {
+            nombre: prompt('Ingrese su nombre'),
+            apellido: prompt('Ingrese su apellido'),
+            edad: Number(prompt('Ingrese su edad')),
+            dni: Number(prompt('Ingrese su dni')),
+            direccion: prompt('Ingrese su direccion'),
+            telefono: Number(prompt('Ingrese su telefono'))
+        };
+
+
+        // let color = '';
+
+        // if (persona.edad >= 18) {
+        //     color = 'green';
+        // } else {
+        //     color = 'red';
+        // }
+
+        // const color = persona.edad >= 18 ? 'green' : 'red';
+
+        // const color = persona.edad >= 18
+        //                 ? 'green'
+        //                 : 'red';
+
+        // contenedor.innerHTML = `
+        //     <h2 style="color: ${color};">${persona.nombre} ${persona.apellido}</h2>
+        //     <ul>
+        //         <li>
+        //             <b>Edad:</b> ${persona.edad}
+        //         </li>
+        //         <li>
+        //             <b>DNI:</b> ${persona.dni}
+        //         </li>
+        //         <li>
+        //             <b>Telefono:</b> ${persona.telefono}
+        //         </li>
+        //         <li>
+        //             <b>Direccion:</b> ${persona.direccion}
+        //         </li>
+        //     </ul>
+        // `;
+
+        // const h2 = document.querySelector('h2');
+
+        // if (h2) {
+        //     if (persona.edad >= 18) {
+        //         h2.style.color = 'green';
+        //         // h2.style.backgroundColor = 'green';
+        //     } else {
+        //         h2.style.color = 'red';
+        //     }
+        // }
+
+
+
+
+
+
+
+
+
+        // const clase = persona.edad >= 18 ? 'mayor-edad' : 'menor-edad';
+
+        // contenedor.innerHTML = `
+        //     <h2 class="${clase}">${persona.nombre} ${persona.apellido}</h2>
+        //     <ul>
+        //         <li>
+        //             <b>Edad:</b> ${persona.edad}
+        //         </li>
+        //         <li>
+        //             <b>DNI:</b> ${persona.dni}
+        //         </li>
+        //         <li>
+        //             <b>Telefono:</b> ${persona.telefono}
+        //         </li>
+        //         <li>
+        //             <b>Direccion:</b> ${persona.direccion}
+        //         </li>
+        //     </ul>
+        // `;
+
+        contenedor.innerHTML = `
+            <h2 class="nombre">${persona.nombre} ${persona.apellido}</h2>
+            <ul>
+                <li>
+                    <b>Edad:</b> ${persona.edad}
+                </li>
+                <li>
+                    <b>DNI:</b> ${persona.dni}
+                </li>
+                <li>
+                    <b>Telefono:</b> ${persona.telefono}
+                </li>
+                <li>
+                    <b>Direccion:</b> ${persona.direccion}
+                </li>
+            </ul>
+        `;
+
+        const h2 = document.querySelector('h2');
+
+        if (h2) {
+            const clase = persona.edad >= 18 ? 'mayor-edad' : 'menor-edad';
+            // h2.className = 'mayor-edad';
+            // h2.className += ' mayor-edad';
+            h2.classList.add(clase);
+            // h2.classList.remove(clase);
+            // h2.classList.toggle(clase);
+        }
+    </script>
+</body>
+</html>

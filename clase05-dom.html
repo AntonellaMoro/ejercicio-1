@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 05 - DOM</title>
+    <style>
+        h1 {
+            color: red;
+        }
+
+        #item {
+            color: green;
+        }
+
+        .subtitulo {
+            color: blue;
+        }
+
+        /* em {
+            font-style: normal;
+        } */
+    </style>
+</head>
+<body>
+    <h1 id="titulo"></h1>
+    <h2 class="subtitulo">Subtitulo</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit accusantium, laudantium incidunt mollitia eius sunt quidem nam dicta ex! Libero fugit ex iusto vitae eveniet minima recusandae a harum nostrum. Tempora sint, autem repellendus dolorem voluptate porro in saepe asperiores cum ipsum temporibus aliquid ea esse sunt distinctio maxime culpa.</p>
+
+    <h2>Subtitulo</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit accusantium, laudantium incidunt mollitia eius sunt quidem nam dicta ex! Libero fugit ex iusto vitae eveniet minima recusandae a harum nostrum. Tempora sint, autem repellendus dolorem voluptate porro in saepe asperiores cum ipsum temporibus aliquid ea esse sunt distinctio maxime culpa.</p>
+
+    <h2 class="subtitulo">Subtitulo</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit accusantium, laudantium incidunt mollitia eius sunt quidem nam dicta ex! Libero fugit ex iusto vitae eveniet minima recusandae a harum nostrum. Tempora sint, autem repellendus dolorem voluptate porro in saepe asperiores cum ipsum temporibus aliquid ea esse sunt distinctio maxime culpa.</p>
+
+    <ul>
+        <li>Item 1</li>
+        <li id="item">Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    
+
+    <script>
+        // document.getElementById: object || null
+        const item = document.getElementById('item');
+        console.log(item);
+
+        console.log(item.textContent);
+
+        const titulo = document.getElementById('titulo');
+        // titulo.textContent = 'Nuevo Valor';
+
+        // titulo.innerHTML = 'Nuevo <em>Valor</em>';
+
+
+        const nombre = prompt('Ingrese su nombre');
+
+        titulo.textContent = `Bienvenido ${nombre}`;
+
+
+
+        // // document.getElementsByClassName: HTMLCollection
+        // const subtitulos = document.getElementsByClassName('subtitulo');
+        // console.log(subtitulos);
+
+        // // document.getElementsByTagName: HTMLCollection
+        // const parrafos = document.getElementsByTagName('p');
+        // console.log(parrafos)
+
+        // // document.querySelector: object || null
+        // const li = document.querySelector('#item');
+        // console.log(li);
+
+        // document.querySelectorAll: NodeList
+        const h2 = document.querySelectorAll('.subtitulo');
+        console.log(h2);
+    </script>
+</body>
+</html>

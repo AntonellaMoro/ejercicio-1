@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 03</title>
+</head>
+<body>
+    
+    <script>
+        'use strict';
+
+        // Comentario de linea
+        /*
+            Comentario
+            de
+            bloque
+        */
+
+        let nombre;
+        nombre = 'jonathan';
+        // console.log('hola');
+        console.log(nombre);
+
+        let apellido = 'm';
+        console.log(apellido);
+
+        // let variable = 'hola';
+        // variable = 1;
+        // variable = true;
+        // console.log(variable);
+
+        let edad = 1;
+        console.log(edad);
+
+        let pi = 3.14;
+        console.log(pi);    
+        
+        let verdadero = true;
+        let falso = false;
+
+        let indefinido = undefined;
+        let nulo = null;
+
+        let variable;
+        console.log(variable); // undefined
+
+        console.log(typeof nombre); // string
+        console.log(typeof pi); // number
+        console.log(typeof verdadero); // boolean
+        console.log(typeof indefinido); // undefined
+        console.log(typeof nulo); // object (null)
+
+        // let cliente = null;
+
+        let nombreDelUsario = 'usuario';
+
+        const iva = 21;
+        // iva = 10.5;
+
+        // const constante = 'valor';
+
+        const direccion = 'Av. Cordoba 800';
+
+
+        const suma = 10 + 20;
+        console.log(suma);
+
+        const resta = 10 - 20;
+        console.log(resta);
+
+        const multiplicar = 10 * 20;
+        console.log(multiplicar);
+
+        const dividir = 10 / 20;
+        console.log(dividir);
+
+        const resto = 21 % 10;
+        console.log(resto);
+
+        const calculo = 10 + 20 * 3;
+        console.log(calculo);
+
+        // const promedio = (10 + 8 + 7) / 3;
+        // console.log(promedio);
+
+
+        console.log('El numero 10 es mayor que el numero 20', 10 > 20); // false
+        console.log('El numero 20 es mayor que el numero 10', 20 > 10); // true
+
+        console.log('El numero 10 es menor que el numero 20', 10 < 20); // true
+        console.log('El numero 20 es menor que el numero 10', 20 < 10); // false
+
+        console.log('El numero 10 es menor que el numero 10', 10 < 10); // false
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10); // true
+
+        console.log('El numero 10 es mayor que el numero 10', 10 > 10); // false
+        console.log('El numero 10 es mayor o igual que el numero 10', 10 >= 10); // true
+
+        console.log('El numero 10 es igual que el numero 10', 10 == 10); // true
+        console.log('El numero 10 es distinto que el numero 20', 10 != 20); // true
+
+        // console.log('El numero 10 es igual que el string "10"', 10 == '10'); // true
+        // console.log('El numero 10 es distinto que el string "10"', 10 != '10'); // false
+
+        console.log('El numero 10 es igual (e) que el string "10"', 10 === '10'); // false
+        console.log('El numero 10 es distinto (e) que el string "10"', 10 !== '10'); // true
+
+
+
+        // alert('Los datos se guardaron exitosamente');
+
+        // const eliminar = confirm('Esta seguro que desea eliminar el producto?');
+        // alert(eliminar);
+
+        // prompt('Ingrese su nombre', 'Jonathan');
+        // const nombreDelUsuario = prompt('Ingrese su nombre');
+        // alert(nombreDelUsuario);
+        // console.log(nombreDelUsuario);
+        // console.log(typeof nombreDelUsuario);
+
+
+
+        // const edadDelUsuario = Number(prompt('Ingrese su edad'));
+
+
+        // const edadDelUsuarioString = prompt('Ingrese su edad');
+        // const edadDelUsuario = Number(edadDelUsuarioString);
+
+
+        // if (edadDelUsuario >= 18) {
+        //     alert('Sos mayor de edad');
+        // }
+
+        // if (edadDelUsuario < 18) {
+        //     alert('Sos menor de edad');
+        // }
+
+        // if (edadDelUsuario >= 18) {
+        //     alert('Sos mayor de edad');
+        // } else {
+        //     alert('Sos menor de edad');
+        // }
+
+        // if (edadDelUsuario < 18) {
+        //     alert('Sos menor de edad');
+        // } else {
+        //     alert('Sos mayor de edad');
+        // }
+
+
+        // Solicitar al usuario que ingrese 3 notas
+        // Calcular el promedio de las 3 notas
+        // Informar si el alumno aprobo o no la materia ( promedio >= 6 )
+
+
+        // const notaUno = parseInt(prompt('Ingrese la nota 1'), 10);
+		// const notaDos = parseInt(prompt('Ingrese la nota 2'), 10);
+		// const notaTres = parseInt(prompt('Ingrese la nota 3'), 10);
+		// const cantNotas = 3; // no magic numbers
+		// const promedio = (notaUno + notaDos + notaTres) / cantNotas;
+		
+		// if (promedio >= 6) {
+		// 	alert('El alumno aprobo el examen');
+		// } else {
+		// 	alert('El alumno desaprobo el examen');
+		// }	
+
+
+        // const(3+9+10) = 22;
+
+        // if(alumnoAprobo >= 6) ¨{
+
+        //     alert('Aprobe la materia');
+        // } else {}
+
+
+        // const notaDeMatematica = Number(prompt('Ingrese la nota de Matematica'));
+        // console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10); 
+        // const notaDeLengua = Number(prompt('Ingrese la nota de Lengua'));
+        // console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10); 
+        // const notaDeHistoria = Number(prompt('Ingrese la nota de Historia'));
+        // console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        // const cantidadNotas = 3;
+        // const notaAprobacion = 6;
+        // const promedioDeNotas = (notaDeMatematica + notaDeLengua + notaDeHistoria) / cantidadNotas;
+        // console.log(promedioDeNotas);
+        // if (promedioDeNotas >= notaAprobacion) {
+        //     // alert('El alumno aprobo el examen con promedio de ' + promedioDeNotas);
+        //     alert(`El alumno aprobo el examen con promedio de ${promedioDeNotas}`);
+        // } else {
+        //     // alert('El alumno desaprobo el examen con promedio de ' + promedioDeNotas);
+        //     alert(`El alumno desaprobo el examen con promedio de ${promedioDeNotas}`);
+        // }
+
+
+        // Solicitar al usuario que ingrese un numero del 1 al 10
+        // Si el numero ingresado es igual a 7 O 3 O 1 gano, sino perdio
+
+        // const numeroUsuario = Number(prompt('Ingrese un numero del 1 al 10'));
+
+        // if (numeroUsuario === 7) {
+        //     alert('Gano');
+        // } else {
+        //     if (numeroUsuario === 3) {
+        //         alert('Gano');
+        //     } else {
+        //         alert('Perdio');
+        //     }
+        // }
+
+        // if (numeroUsuario === 7) {
+        //     alert('Gano');
+        // } else if (numeroUsuario === 3) {
+        //     alert('Gano');
+        // } else {
+        //     alert('Perdio');
+        // }
+
+        /*
+            X | OR | Y      X: numeroUsuario === 7, Y: numeroUsuario === 3
+            ----------
+            T | T  | T
+            T | T  | F      7: X: T, Y: F
+            F | T  | T      3: X: F, Y: T
+            F | F  | F      5: X: F, Y: F
+        */
+        
+
+        // if (numeroUsuario === 7 || numeroUsuario === 3 || numeroUsuario === 1) {
+        //     alert('Gano');
+        // } else {
+        //     alert('Perdio');
+        // }
+
+
+        // Solicitar al usuario un numero del 1 al 10
+        // Solicitar al usuario que ingrese un color (rojo, azul o verde)
+        // Si el numero ingresado es 5 Y el color es rojo entonces gano
+        // Sino perdio
+
+        // const numeroUsuario = Number(prompt('Ingrese un numero del 1 al 10'));
+        // const colorUsuario = prompt('Ingrese un color (rojo, azul o verde)');
+
+        // if (numeroUsuario === 5) {
+        //     if (colorUsuario === 'rojo') {
+        //         alert('Gano');
+        //     } else {
+        //         alert('Perdio');
+        //     }
+        // } else {
+        //     alert('Perdio');
+        // }
+
+        /*
+            X | AND | Y      X: numeroUsuario === 5, Y: color === 'rojo'
+            ----------
+            T |  T | T       5, 'rojo': X: T, Y: T
+            T |  F | F       5, 'azul': X: T, Y: F 
+            F |  F | T       2, 'rojo': X: F, Y: T    
+            F |  F | F       2, 'azul': X: F, Y: F  
+        */
+
+
+        // if (numeroUsuario === 5 && colorUsuario === 'rojo') {
+        //     alert('Gano');
+        // } else {
+        //     alert('Perdio');
+        // }
+
+        // console.log('True && True', true && true);
+        // console.log('False && True', false && true);
+        // console.log('True && False', true && false);
+        // console.log('False && False', false && false);
+
+        // console.log('True || True', true || true);
+        // console.log('False || True', false || true);
+        // console.log('True || False', true || false);
+        // console.log('False || False', false || false);
+
+
+        // if (true || asdagdfsadagfdasgh) {
+        //     alert('Verdadero');
+        // }
+
+        // if (false && asdagdfsadagfdasgh) {
+        // } else {
+        //     alert('Falso');
+        // }
+
+        /*
+            X | NOT X
+            ---------
+            T |  F
+            F |  T
+        */
+
+        // console.log('!true', !true);
+        // console.log('!false', !false);
+
+        // const login = false;
+
+        // if (login) {
+        //     alert('Pantalla Bienvenido');
+        // } else {
+        //     alert('Pantalla Login');
+        // }
+
+        // if (!login) {
+        //     alert('Pantalla Login');
+        // }
+
+
+
+
+        // Solicitar al usuario que ingrese nombre, apellido y 3 notas del alumno 1
+        // Solicitar al usuario que ingrese nombre, apellido y 3 notas del alumno 2
+        // Calcular el promedio del alumno 1
+        // Calcular el promedio del alumno 2
+        // Informar si el alumno 1 aprobo la materia
+        // Informar si el alumno 2 aprobo la materia
+        // Informar el alumno con mejor promedio
+        // Informar si todos los alumnos aprobaron la materia
+
+
+        // Caso 1
+        // Juan Perez 6, 6, 6 - Promedio: 6
+        // Carlos Gomez 8, 8, 8  - Promedio: 8
+            // Juan Perez aprobo la materia con promedio de 6
+            // Carlos Gomez aprobo la materia con promedio de 8
+            // Carlos Gomez es el mejor promedio con 8
+            // Ambos alumnos aprobaron la materia
+
+        // Caso 2
+        // Juan Perez 1, 1, 1 - Promedio: 1
+        // Carlos Gomez 8, 8, 8 - Promedio: 8
+            // Juan Perez no aprobo la materia con promedio de 1
+            // Carlos Gomez aprobo la materia con promedio de 8
+            // Carlos Gomez es el mejor promedio con 8
+            // Solo Carlos Gomez aprobo la materia
+
+        // Caso 3
+        // Juan Perez 1, 1, 1 - Promedio: 1
+        // Carlos Gomez 2, 2, 2 - Promedio: 2
+            // Juan Perez no aprobo la materia con promedio de 1
+            // Carlos Gomez no aprobo la materia con promedio de 2
+            // Carlos Gomez es el mejor promedio con 2
+            // Ambos alumnos no aprobo la materia
+
+        // Caso 2
+        // Juan Perez 8, 8, 8 - Promedio:8
+        // Carlos Gomez 1, 1, 1 - Promedio: 1
+            // Juan Perez aprobo la materia con promedio de 8
+            // Carlos Gomez no aprobo la materia con promedio de 1
+            // Juan Perez es el mejor promedio con 8
+            // Solo Juan Perez aprobo la materia
+
+
+
+
+
+
+
+        // Solicitar al usuario que ingrese nombre, apellido y 3 notas del alumno 1
+        // Solicitar al usuario que ingrese nombre, apellido y 3 notas del alumno 2
+        // Calcular el promedio del alumno 1
+        // Calcular el promedio del alumno 2
+        // Informar si el alumno 1 aprobo la materia
+        // Informar si el alumno 2 aprobo la materia
+        // Informar el alumno con mejor promedio
+        // Informar si todos los alumnos aprobaron la materia
+
+
+
+        // const Nombre = prompt('Ingresar nombre');
+        // const Apellido = prompt('Ingresar apellido');
+        // const Nota1 = Number(prompt('Ingresar nota 1'));
+        // const Nota2 = Number(prompt('Ingresar nota 2'));
+        // const Nota3 = Number(prompt('Ingresar nota 3'));
+        
+        // const promedio = (Nota1 + Nota2 + Nota3) / 3;
+        
+        // if (promedio >= 6){
+        //     alert('Materia aprobada')
+        // } else{
+        //     alert('Materia desaprobada')
+        // }
+
+
+        const cantidadNotas = 3;
+        const notaAprobacion = 6;
+
+        const nombreAlumno1 = prompt('Ingrese el nombre del alumno 1');
+        const apellidoAlumno1 = prompt('Ingrese el apellido del alumno 1');
+        const notaDeMatematica1 = Number(prompt('Ingrese la nota de Matematica del alumno 1'));
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        const notaDeLengua1 = Number(prompt('Ingrese la nota de Lengua del alumno 1'));
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        const notaDeHistoria1 = Number(prompt('Ingrese la nota de Historia del alumno 1'));
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        const promedioDeNotasAlumno1 = (notaDeMatematica1 + notaDeLengua1 + notaDeHistoria1) / cantidadNotas;
+        console.log(promedioDeNotasAlumno1);
+
+        if (promedioDeNotasAlumno1 >= notaAprobacion) { 
+            alert(`El alumno aprobo el examen con promedio de ${promedioDeNotasAlumno1}`);
+        } else {
+            alert(`El alumno desaprobo el examen con promedio de ${promedioDeNotasAlumno1}`);
+        }
+
+        const nombreAlumno2 = prompt('Ingrese el nombre del alumno 2');
+        const apellidoAlumno2 = prompt('Ingrese el apellido del alumno 2');
+        const notaDeMatematica2 = Number(prompt('Ingrese la nota de Matematica del alumno 2'));
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        const notaDeLengua2 = Number(prompt('Ingrese la nota de Lengua del alumno 2'));
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        const notaDeHistoria2 = Number(prompt('Ingrese la nota de Historia del alumno 2'));
+        console.log('El numero 10 es menor o igual que el numero 10', 10 <= 10);
+        const promedioDeNotasAlumno2 = (notaDeMatematica2 + notaDeLengua2 + notaDeHistoria2) / cantidadNotas;
+        console.log(promedioDeNotasAlumno2);
+        if (promedioDeNotasAlumno2 >= notaAprobacion) {
+            alert(`El alumno aprobo el examen con promedio de ${promedioDeNotasAlumno2}`);
+        } else {
+            alert(`El alumno desaprobo el examen con promedio de ${promedioDeNotasAlumno2}`);
+        }
+
+        // const mejorPromedio = Math.max(promedioDeNotasAlumno1, promedioDeNotasAlumno2);
+        // alert(`El mejor promedio es ${mejorPromedio}`);
+
+        if (promedioDeNotasAlumno1 >= promedioDeNotasAlumno2) {
+            alert(`El alumno ${nombreAlumno1} ${apellidoAlumno1} tiene el mejor promedio ${promedioDeNotasAlumno1}`);
+        } else {
+            alert(`El alumno ${nombreAlumno2} ${apellidoAlumno2} tiene el mejor promedio ${promedioDeNotasAlumno2}`);
+        }
+        
+        if (promedioDeNotasAlumno1 >= notaAprobacion && promedioDeNotasAlumno2 >= notaAprobacion) {
+            alert('Ambos alumnos aprobaron la materia');
+        } else if (promedioDeNotasAlumno1 >= notaAprobacion) {
+            alert(`${nombreAlumno1} ${apellidoAlumno1} aprobo la materia`);
+        } else if (promedioDeNotasAlumno2 >= notaAprobacion) {
+            alert(`${nombreAlumno2} ${apellidoAlumno2} aprobo la materia`);
+        } else {
+            alert('Ambos alumnos desaprobaron la materia');
+        }
+
+
+    </script>
+</body>
+</html>
